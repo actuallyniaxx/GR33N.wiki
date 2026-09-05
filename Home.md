@@ -33,7 +33,7 @@ No, and you can't. GR33N uses Microsoft's device-code flow: the console shows a 
 <p><strong>Why is the audio behind the video?</strong>
 On purpose, and it's the single biggest limitation right now — see <a href="https://github.com/actuallyniaxx/GR33N/issues/2">#2</a>. There's a buffer keeping the audio aligned with the video's own jitter buffer. It means GR33N is a poor fit for rhythm games, or for competitive games you play by ear.</p>
 <p><strong>My picture went black but the sound kept going.</strong>
-Known, and it's the one being worked on — <a href="https://github.com/actuallyniaxx/GR33N/issues/1">#1</a>. It only happens on real hardware, never on RPCS3. If you can capture a log of it happening, that genuinely helps: see <a href="https://claude.ai/cowork/Reporting-a-problem">Reporting a problem</a>.</p>
+Known, and it's the one being worked on — <a href="https://github.com/actuallyniaxx/GR33N/issues/1">#1</a>. It only happens on real hardware, never on RPCS3. If you can capture a log of it happening, that genuinely helps: see <a href="https://github.com/actuallyniaxx/GR33N/wiki/Reporting-a-problem">Reporting a problem</a>.</p>
 <p><strong>Are the triggers really analogue?</strong>
 Yes. L2 and R2 send real pressure, not on/off. GR33N asks the pad for pressure reporting at startup; if your pad refuses — some third-party clones do — they fall back to working as 100 % buttons.</p>
 <p><strong>Can I change the game language?</strong>
