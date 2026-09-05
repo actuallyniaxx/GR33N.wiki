@@ -43,5 +43,5 @@ Leave it on Automatic unless you have a reason. If you want to check, the region
 <p><strong>Where are my settings stored?</strong>
 Next to the application, in <code>config.cfg</code>. Deleting it resets everything to defaults. <code>token.dat</code>, alongside it, is your sign-in — delete that one and GR33N will ask you to sign in again.</p>
 <h2>About the project</h2>
-<p>GR33N is built on <a href="https://github.com/rmrf404/green-nx">green-nx</a> by rmrf404, the xCloud client for the Nintendo Switch, and was inspired by <a href="https://github.com/Day-OS/green-vita">green-vita</a> by Day-OS. Full third-party licences are in <a href="https://github.com/actuallyniaxx/GR33N/blob/main/CREDITOS.md">CREDITOS.md</a>.</p>
+<p>GR33N is built on <a href="https://github.com/rmrf404/green-nx">green-nx</a> by rmrf404, the xCloud client for the Nintendo Switch, and was inspired by <a href="https://github.com/Day-OS/green-vita">green-vita</a> by Day-OS. Full third-party licences are in <a href="https://github.com/actuallyniaxx/GR33N/blob/main/CREDITS.md">CREDITS.md</a>.</p>
 <p>Licensed under the <strong>GPL-3.0</strong>. GR33N is an independent homebrew project and is not affiliated with or endorsed by Microsoft, Xbox, Sony, or PlayStation.</p></body></html><!--EndFragment-->
