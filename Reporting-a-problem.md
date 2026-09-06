@@ -35,7 +35,7 @@ python3 tools/gr33n-server.py
 On Windows there's a `server.bat` that does the same thing.
 
 > [!IMPORTANT]
-> **On Windows, run it in Windows — not in WSL.** WSL2 sits behind a NAT and the console's discovery broadcast never reaches it. This bites people using RPCS3 especially, because everything else about their setup is in WSL.
+> **On Windows, run it in Windows — not in WSL.** WSL2 sits behind a NAT and the console's discovery broadcast never reaches it. This bites people compiling GR33N on their own especially, because everything else about their setup is in WSL.
 
 You should see it announce itself and start waiting. It listens on **UDP port 9330**.
 
